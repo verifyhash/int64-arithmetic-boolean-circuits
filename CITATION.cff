@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these 64-bit integer Boolean circuits, please cite this release."
+title: "64-Bit Integer Arithmetic Zero-NOT Boolean Circuits (14-Circuit Pareto Frontier vs Bristol Fashion)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/int64-arithmetic-boolean-circuits"

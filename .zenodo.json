@@ -1,0 +1,24 @@
+{
+  "title": "64-Bit Integer Arithmetic Zero-NOT Boolean Circuits (14-Circuit Pareto Frontier vs Bristol Fashion)",
+  "upload_type": "software",
+  "description": "<p>Fourteen verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} providing concrete Pareto trade-offs for 64-bit integer arithmetic (adder64, sub64, neg64, mult64, mult2_64, udivide64, divide64) against the Bristol Fashion MPC-Circuits 64-bit netlists. Strict dominance highlights: mult2_64_min_and at 5,584 AND / 17,973 gates (-31.3% AND, -35.9% gates vs 8,128 / 28,032); mult64_min_and at 3,798 AND / 11,477 gates (-5.8% AND, -16.1% gates vs 4,033 / 13,675); divide64_min_and at 4,410 AND / 19,220 gates / AD=2,330 (-5.4% AND, -35.8% gates, 1.78x shallower vs 4,664 / 29,926 / AD=4,158); plus low-AD Pareto trade-off profiles reaching AD=17 on mult2_64 (9,197 AND), AD=15 on mult64 (4,387 AND), AD=467/453 on divide64/udivide64 (13,153/12,592 AND), and AD=7/7/6 on adder64/sub64/neg64.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Boolean circuit",
+    "Bristol Fashion",
+    "MPC",
+    "FHE",
+    "Karatsuba",
+    "Wallace tree",
+    "Sklansky adder",
+    "64-bit multiplier",
+    "64-bit division",
+    "AND-depth"
+  ],
+  "version": "1.0.0"
+}
